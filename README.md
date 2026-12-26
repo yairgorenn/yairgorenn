@@ -15,7 +15,13 @@ I enjoy exploring new technologies, building practical solutions and using AI to
 
 I believe in **sharing knowledge and practical solutions**. There's no need to reinvent the wheel when we can learn from one another and build something better.
 
+### [SYSMAC AI](https://yair-goren.com/#sysmac-ai)
+
+I built SYSMAC AI by combining OpenAI Codex with my own Python SDK for OMRON Sysmac Studio. I use it to turn machine requirements into PLC logic, HMI screens and motion control code.
+
+In the [Flying Shear demo](https://youtu.be/TYk-lVU5cTE), I tested all three together in a 3D simulation where the machine cuts material into 360 mm lengths without stopping the feed.
+
 ### Find out more
 
-- 🌐 [Personal website & projects](https://yairgorenn.github.io/yair-portfolio/)
+- 🌐 [yair-goren.com](https://yair-goren.com/) - Portfolio and projects
 - 📫 [Email me](mailto:yairgorenn@gmail.com)

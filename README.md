@@ -9,7 +9,8 @@ My focus is on understanding machines as complete systems - from sensors, drives
 - **Industrial control:** PLC programming, HMI, motion control and servo systems
 - **Machine integration:** Machine vision, robotics, sensors, drives and troubleshooting
 - **Industrial communication:** EtherCAT, EtherNet/IP, Modbus TCP and other fieldbus technologies
-- **Software:** Python, C#, Java, VB.NET, databases and automation tools
+- **Software:** I work primarily in Python to build automation tools and integrate applications with databases.
+- **Cloud deployment:** I deploy and manage web applications and background services on Railway, with automated deployments from GitHub.
 
 I enjoy exploring new technologies, building practical solutions and using AI tools to support development and problem-solving.
 
